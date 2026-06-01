@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File a Report — UniFind</title>
+  <meta name="description" content="File a lost or found report with the campus lost and found office. Provide specific item telemetry to check instant locker matches.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background Glowing Orbs -->
+  <div class="bg-glow glow-top-right"></div>
+  <div class="bg-glow glow-bottom-left" style="background: radial-gradient(circle, rgba(6, 182, 212, 0.1) 0%, rgba(6, 4, 13, 0) 70%);"></div>
+
+  <!-- FIXED NAVIGATION HEADER -->
+  <header class="header-nav" id="headerNav">
+    <!-- Logo -->
+    <a href="index.html" class="logo">
+      <div class="logo-dot"></div>
+      Uni<span>Find</span>
+    </a>
+
+    <!-- Navigation Menu Wrapper -->
+    <nav class="nav-menu-wrapper" id="navMenu">
+      <ul class="nav-links">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="explore.html" class="nav-link">Explore</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Navigation CTA -->
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary">File a Report</a>
+    </div>
+
+    <!-- Mobile Hamburger Toggle -->
+    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- CONTACT SECTION -->
+  <main class="section">
+    <div class="container">
+      <div class="contact-wrapper">
+        
+        <!-- Left Side: Info -->
+        <div class="contact-info">
+          <div class="badge">
+            <div class="badge-dot" style="background: var(--accent-cyan); box-shadow: 0 0 8px var(--accent-cyan);"></div>
+            Office Support
+          </div>
+          <h2>Campus Lost & <br><span class="text-gradient">Found Report Center</span></h2>
+          <p>Submit details below to file a lost or found item. Our matching engine will scan campus security registries and alert you when a corresponding match is logged.</p>
+          
+          <div class="info-list">
+            <!-- Email -->
+            <div class="info-item">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </div>
+              <div class="info-text">
+                <span>Direct Support</span>
+                <strong>lostandfound@unifind.io</strong>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="info-item">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.57a1.003 1.003 0 00-1.01.24l-2.23 2.23c-2.82-1.44-5.15-3.77-6.59-6.59l2.23-2.23c.27-.27.35-.67.24-1.01-0.37-1.11-.57-2.3-.57-3.53C9 3.48 8.52 3 7.98 3H4.01C3.47 3 3 3.48 3 4.02 3 13.39 10.61 21 19.98 21c.54 0 1.02-.48 1.02-1.02v-3.98c0-.54-.48-1.02-1.02-1.02z"/></svg>
+              </div>
+              <div class="info-text">
+                <span>Coordinator Desk</span>
+                <strong>+1 (800) 555-FIND</strong>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="info-item">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              </div>
+              <div class="info-text">
+                <span>Headquarters Office</span>
+                <strong>Student Center, Room 12B</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Interactive Glassmorphic Form -->
+        <div class="contact-form-container">
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="firstName">First Name</label>
+                <input type="text" id="firstName" class="input-field" required placeholder="John">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="lastName">Last Name</label>
+                <input type="text" id="lastName" class="input-field" required placeholder="Doe">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address</label>
+              <input type="email" id="email" class="input-field" required placeholder="john.doe@gmail.com">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="reportType">Report Type</label>
+              <select id="reportType" class="input-field" required>
+                <option value="" disabled selected>Select report objective</option>
+                <option value="lost">Report a Lost Item</option>
+                <option value="found">Report a Found Item</option>
+                <option value="inquire">General Verification Claim Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="itemCategory">Item Category</label>
+              <select id="itemCategory" class="input-field" required>
+                <option value="" disabled selected>Select item category</option>
+                <option value="electronics">Electronics (Phones, Laptops, Earbuds)</option>
+                <option value="keys-wallets">Keys, Wallets, IDs, Cards</option>
+                <option value="books-bags">Bags, Calculators, Textbooks, Gear</option>
+                <option value="clothing">Clothing, Jewelry, Accessories</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 32px;">
+              <label class="form-label" for="message">Item Details & Descriptors</label>
+              <textarea id="message" class="input-field" required placeholder="Describe colors, keychains, scratches, serial numbers, last seen locations, date missing, or proof of ownership..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; height: 48px;">
+              Submit Official Report
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo-box">
+          <a href="index.html" class="logo">
+            <div class="logo-dot"></div>
+            Uni<span>Find</span>
+          </a>
+          <p>Reconnecting our university community with lost valuables through elegant and secure digital retrieval.</p>
+        </div>
+        
+        <div>
+          <h4 class="footer-heading">Ecosystem</h4>
+          <ul class="footer-links">
+            <li><a href="explore.html">Recent Discoveries</a></li>
+            <li><a href="contact.html">Report Lost Item</a></li>
+            <li><a href="contact.html">Report Found Item</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">Matching Algorithm</a></li>
+            <li><a href="about.html">Locker Guides</a></li>
+            <li><a href="contact.html">Campus Security</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Connect</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Help Desk</a></li>
+            <li><a href="#">X / Twitter</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 UniFind Technologies Inc. All rights reserved.</p>
+        <p>Made with &hearts; for the global academic community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

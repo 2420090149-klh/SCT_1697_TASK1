@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recent Discoveries — UniFind</title>
+  <meta name="description" content="Browse recent items found on university grounds. Use location and category filters to locate your belongings and submit verification claims.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background Glowing Orbs -->
+  <div class="bg-glow glow-top-right"></div>
+  <div class="bg-glow glow-bottom-left" style="background: radial-gradient(circle, rgba(139, 92, 246, 0.12) 0%, rgba(6, 4, 13, 0) 70%);"></div>
+
+  <!-- FIXED NAVIGATION HEADER -->
+  <header class="header-nav" id="headerNav">
+    <!-- Logo -->
+    <a href="index.html" class="logo">
+      <div class="logo-dot"></div>
+      Uni<span>Find</span>
+    </a>
+
+    <!-- Navigation Menu Wrapper -->
+    <nav class="nav-menu-wrapper" id="navMenu">
+      <ul class="nav-links">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="explore.html" class="nav-link">Explore</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Navigation CTA -->
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary">File a Report</a>
+    </div>
+
+    <!-- Mobile Hamburger Toggle -->
+    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- EXPLORE MAIN SECTION -->
+  <main class="section">
+    <div class="container">
+      <div class="page-header">
+        <h1 class="text-gradient">Recent Discoveries</h1>
+        <p>Search found items listed by campus coordinators and start a secure claim verification.</p>
+      </div>
+
+      <!-- Live Interactive Search & Filters -->
+      <div class="filter-bar">
+        <div class="search-input-wrapper">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+          </svg>
+          <input type="text" class="input-field" placeholder="Search by description, color, brand..." id="searchInput">
+        </div>
+        
+        <select class="input-field" id="locationFilter">
+          <option value="">All Locations</option>
+          <option value="Library">Campus Library</option>
+          <option value="Gym">Campus Gym</option>
+          <option value="Science Hall">Science Hall</option>
+          <option value="Student Lounge">Student Lounge</option>
+          <option value="Campus Courtyard">Campus Courtyard</option>
+        </select>
+
+        <select class="input-field" id="categoryFilter">
+          <option value="">All Categories</option>
+          <option value="electronics">Electronics</option>
+          <option value="keys-wallets">Keys & Wallets</option>
+          <option value="books-bags">Bags & Books</option>
+          <option value="clothing">Clothing & Jewelry</option>
+        </select>
+
+        <select class="input-field" id="statusFilter">
+          <option value="">Any Status</option>
+          <option value="available">Available to Claim</option>
+          <option value="matching">Match Pending</option>
+        </select>
+      </div>
+
+      <!-- Dynamic Cards Grid -->
+      <div class="card-grid" id="universityGrid">
+        
+        <!-- Lost Item Card 1 -->
+        <article class="card" data-location="Library" data-category="electronics" data-status="available">
+          <div class="card-image-box">
+            <img src="assets/images/radar.png" alt="MacBook Pro 14-inch">
+            <div class="card-overlay-badge">Available</div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">MacBook Pro 14-inch</h3>
+            <div class="card-location">
+              <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Library Room 302
+            </div>
+            <p class="card-desc">Space Gray casing, black keyboard. Found under desk #14 on the third floor. Serial ends in D5F.</p>
+            <div class="card-tags">
+              <span class="tag">Apple</span>
+              <span class="tag">Space Gray</span>
+              <span class="tag">Verified Locker</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                Locker Location
+                <strong>Cabinet B4</strong>
+              </div>
+              <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Initiate Claim</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Lost Item Card 2 -->
+        <article class="card" data-location="Gym" data-category="keys-wallets" data-status="available">
+          <div class="card-image-box">
+            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #1e1b4b 0%, #311042 100%); display: flex; align-items: center; justify-content: center; font-size: 2.5rem;">💼</div>
+            <div class="card-overlay-badge">Available</div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Leather Bifold Wallet</h3>
+            <div class="card-location">
+              <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Gym Locker Rooms
+            </div>
+            <p class="card-desc">Brown bifold leather wallet by Fossil. Contains a student ID (starts with 8021) and various keys inside.</p>
+            <div class="card-tags">
+              <span class="tag">Fossil</span>
+              <span class="tag">Brown Leather</span>
+              <span class="tag">Keys Inside</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                Locker Location
+                <strong>Cabinet A2</strong>
+              </div>
+              <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Initiate Claim</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Lost Item Card 3 -->
+        <article class="card" data-location="Science Hall" data-category="books-bags" data-status="available">
+          <div class="card-image-box">
+            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #0f172a 0%, #0369a1 100%); display: flex; align-items: center; justify-content: center; font-size: 2.5rem;">🧮</div>
+            <div class="card-overlay-badge">Available</div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Scientific Graphing Calculator</h3>
+            <div class="card-location">
+              <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Science Hall Lab 4B
+            </div>
+            <p class="card-desc">Texas Instruments TI-84 Plus. Black casing, yellow battery label on the back. Initials 'A.K.' lightly engraved.</p>
+            <div class="card-tags">
+              <span class="tag">TI-84</span>
+              <span class="tag">Science lab</span>
+              <span class="tag">Engraved Initials</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                Locker Location
+                <strong>Cabinet C1</strong>
+              </div>
+              <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Initiate Claim</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Lost Item Card 4 -->
+        <article class="card" data-location="Student Lounge" data-category="electronics" data-status="matching">
+          <div class="card-image-box">
+            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #022c22 0%, #064e3b 100%); display: flex; align-items: center; justify-content: center; font-size: 2.5rem;">🎧</div>
+            <div class="card-overlay-badge" style="color: var(--accent-purple); border-color: rgba(139, 92, 246, 0.25);">Matching</div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Sony Noise-Cancelling Headphones</h3>
+            <div class="card-location">
+              <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Student Lounge Desk
+            </div>
+            <p class="card-desc">Model WH-1000XM4, black color, inside a dark gray protective hard zip case. A potential claim is currently pending.</p>
+            <div class="card-tags">
+              <span class="tag">Sony</span>
+              <span class="tag">WH-1000XM4</span>
+              <span class="tag">Pending Match</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                Locker Location
+                <strong>Cabinet B1</strong>
+              </div>
+              <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Initiate Claim</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Lost Item Card 5 -->
+        <article class="card" data-location="Campus Courtyard" data-category="clothing" data-status="available">
+          <div class="card-image-box">
+            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #451a03 0%, #78350f 100%); display: flex; align-items: center; justify-content: center; font-size: 2.5rem;">💍</div>
+            <div class="card-overlay-badge">Available</div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Silver Chain Link Ring</h3>
+            <div class="card-location">
+              <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              Campus Courtyard Fountain
+            </div>
+            <p class="card-desc">Slightly engraved silver band with link designs on outer edge. Found on concrete bench near the fountain.</p>
+            <div class="card-tags">
+              <span class="tag">Silver Ring</span>
+              <span class="tag">Jewelry</span>
+              <span class="tag">Engraved Link</span>
+            </div>
+            <div class="card-footer">
+              <div class="card-price">
+                Locker Location
+                <strong>Cabinet D3</strong>
+              </div>
+              <a href="contact.html" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">Initiate Claim</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo-box">
+          <a href="index.html" class="logo">
+            <div class="logo-dot"></div>
+            Uni<span>Find</span>
+          </a>
+          <p>Reconnecting our university community with lost valuables through elegant and secure digital retrieval.</p>
+        </div>
+        
+        <div>
+          <h4 class="footer-heading">Ecosystem</h4>
+          <ul class="footer-links">
+            <li><a href="explore.html">Recent Discoveries</a></li>
+            <li><a href="contact.html">Report Lost Item</a></li>
+            <li><a href="contact.html">Report Found Item</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">Matching Algorithm</a></li>
+            <li><a href="about.html">Locker Guides</a></li>
+            <li><a href="contact.html">Campus Security</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Connect</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Help Desk</a></li>
+            <li><a href="#">X / Twitter</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 UniFind Technologies Inc. All rights reserved.</p>
+        <p>Made with &hearts; for the global academic community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  
+  <!-- Client Side Interactive Filters -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchInput = document.getElementById('searchInput');
+      const locationFilter = document.getElementById('locationFilter');
+      const categoryFilter = document.getElementById('categoryFilter');
+      const statusFilter = document.getElementById('statusFilter');
+      const cards = document.querySelectorAll('.card');
+
+      const filterCards = () => {
+        const query = searchInput.value.toLowerCase();
+        const location = locationFilter.value;
+        const category = categoryFilter.value;
+        const status = statusFilter.value;
+
+        cards.forEach(card => {
+          const title = card.querySelector('.card-title').textContent.toLowerCase();
+          const desc = card.querySelector('.card-desc').textContent.toLowerCase();
+          const cardLocation = card.getAttribute('data-location');
+          const cardCategory = card.getAttribute('data-category');
+          const cardStatus = card.getAttribute('data-status');
+
+          const matchesQuery = title.includes(query) || desc.includes(query);
+          const matchesLocation = !location || cardLocation === location;
+          const matchesCategory = !category || cardCategory === category;
+          const matchesStatus = !status || cardStatus === status;
+
+          if (matchesQuery && matchesLocation && matchesCategory && matchesStatus) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      };
+
+      searchInput.addEventListener('input', filterCards);
+      locationFilter.addEventListener('change', filterCards);
+      categoryFilter.addEventListener('change', filterCards);
+      statusFilter.addEventListener('change', filterCards);
+    });
+  </script>
+</body>
+</html>

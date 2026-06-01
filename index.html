@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniFind — Lost & Found Campus Portal</title>
+  <meta name="description" content="The ultimate digital lost and found platform for our campus ecosystem. Report lost valuables, browse active campus discoveries, and claim securely.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background Glowing Orbs -->
+  <div class="bg-glow glow-top-right"></div>
+  <div class="bg-glow glow-bottom-left"></div>
+
+  <!-- FIXED NAVIGATION HEADER -->
+  <header class="header-nav" id="headerNav">
+    <!-- Logo -->
+    <a href="index.html" class="logo">
+      <div class="logo-dot"></div>
+      Uni<span>Find</span>
+    </a>
+
+    <!-- Navigation Menu Wrapper -->
+    <nav class="nav-menu-wrapper" id="navMenu">
+      <ul class="nav-links">
+        <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+        <li class="nav-item"><a href="explore.html" class="nav-link">Explore</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Navigation CTA -->
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary">File a Report</a>
+    </div>
+
+    <!-- Mobile Hamburger Toggle -->
+    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="hero-wrapper">
+        <!-- Hero Content -->
+        <div class="hero-content">
+          <div class="badge">
+            <div class="badge-dot"></div>
+            Next-Gen Campus Lost & Found
+          </div>
+          <h1 class="hero-title">
+            Reconnecting Campus <br>
+            <span class="text-gradient">With Lost Items</span>
+          </h1>
+          <p class="hero-desc">
+            UniFind is our university's intelligent item recovery network. Seamlessly search verified campus discoveries, file immediate missing reports, and claim your valuables securely.
+          </p>
+          <div class="hero-cta">
+            <a href="explore.html" class="btn btn-primary">Browse Found Items</a>
+            <a href="contact.html" class="btn btn-secondary">Report a Lost Item</a>
+          </div>
+        </div>
+
+        <!-- Hero Interactive Graphic -->
+        <div class="hero-graphic">
+          <div class="holo-frame">
+            <img src="assets/images/radar.png" alt="UniFind Lost Item Scanning Radar" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.95;">
+            <div class="holo-circle c-2" style="border-color: rgba(6, 182, 212, 0.25);"></div>
+          </div>
+          
+          <!-- Floating UI Cards for Premium Aesthetic -->
+          <div class="floating-card fc-1">
+            <div class="fc-icon">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+              </svg>
+            </div>
+            <div class="fc-info">
+              <span>Items Reunited</span>
+              <strong>42 Claims Today</strong>
+            </div>
+          </div>
+
+          <div class="floating-card fc-2">
+            <div class="fc-icon" style="background: rgba(139, 92, 246, 0.15); color: var(--accent-purple);">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 11.55C9.64 9.35 6.48 8 3 8v11c3.48 0 6.64 1.35 9 3.55 2.36-2.2 5.52-3.55 9-3.55V8c-3.48 0-6.64 1.35-9 3.55zM12 2c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z"/>
+              </svg>
+            </div>
+            <div class="fc-info">
+              <span>Active Catalog</span>
+              <strong>120+ Listings</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES PROMO SECTION -->
+  <section class="section" style="padding-top: 40px; padding-bottom: 120px;">
+    <div class="container">
+      <div class="page-header">
+        <h2 class="text-gradient" style="font-size: 2.5rem; margin-bottom: 12px;">Engineered for Reconnection</h2>
+        <p>A smart, automated item matching network connecting campus life with secure recoveries.</p>
+      </div>
+
+      <div class="about-features" style="margin-top: 0;">
+        <!-- Feature 1 -->
+        <div class="feature-box">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          </div>
+          <h3 class="feature-title">Smart Scanning</h3>
+          <p class="feature-desc">Our automated campus scanning algorithms pair recently found reports with missing items instantly using key terms.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-box">
+          <div class="feature-icon" style="background: var(--gradient-indigo-purple); box-shadow: 0 4px 15px rgba(139,92,246,0.3);">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.25z"/></svg>
+          </div>
+          <h3 class="feature-title">Verified Claims</h3>
+          <p class="feature-desc">Submit unique proof of ownership (passcodes, identifiers, serial numbers) to unlock locker retrieval codes.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-box">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+          </div>
+          <h3 class="feature-title">Smart Lockers</h3>
+          <p class="feature-desc">Pick up matched items from physical, highly secure smart campus lockers in the Student Lounge, accessible 24/7.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo-box">
+          <a href="index.html" class="logo">
+            <div class="logo-dot"></div>
+            Uni<span>Find</span>
+          </a>
+          <p>Reconnecting our university community with lost valuables through elegant and secure digital retrieval.</p>
+        </div>
+        
+        <div>
+          <h4 class="footer-heading">Ecosystem</h4>
+          <ul class="footer-links">
+            <li><a href="explore.html">Recent Discoveries</a></li>
+            <li><a href="contact.html">Report Lost Item</a></li>
+            <li><a href="contact.html">Report Found Item</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">Matching Algorithm</a></li>
+            <li><a href="about.html">Locker Guides</a></li>
+            <li><a href="contact.html">Campus Security</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Connect</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Help Desk</a></li>
+            <li><a href="#">X / Twitter</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 UniFind Technologies Inc. All rights reserved.</p>
+        <p>Made with &hearts; for the global academic community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
